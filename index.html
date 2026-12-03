@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ONDEX · Paquetería en Mazatlán</title>
 <meta name="description" content="Paquetería local de última milla en Mazatlán. Envíos el mismo día, rastreo en tiempo real y prueba de entrega con GPS, foto y firma.">
+<meta name="theme-color" content="#101326">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="estilos.css">
@@ -14,38 +15,79 @@
 <header id="top"></header>
 
 <section class="hero"><div class="hero-in">
-<div>
-<h1>Envíos dentro de Mazatlán en <span>menos de 4 horas</span>.</h1>
-<p class="lead">Somos una paquetería 100 % local: tu paquete sale del micro-hub más cercano a tu cliente y lo sigues en todo momento, con prueba de entrega con GPS, foto y firma.</p>
-<div class="acts"><a class="btn pri" href="enviar.html">Solicitar un envío</a><a class="btn" href="rastrear.html">Rastrear mi paquete</a><a class="btn" href="negocios.html">Planes para negocios</a></div>
+<div class="reveal">
+<p class="badge-live"><i></i> Entregando hoy en 6 zonas de Mazatlán</p>
+<h1>Tus envíos en Mazatlán, en <span>menos de 4 horas</span>.</h1>
+<p class="lead">Paquetería 100 % local: tu paquete sale del micro-hub más cercano a tu cliente y lo sigues en tiempo real, con prueba de entrega con foto, firma y GPS.</p>
+<div class="acts"><a class="btn pri" href="enviar.html">Solicitar un envío →</a><a class="btn" href="rastrear.html">Rastrear mi paquete</a></div>
 <div class="pts">
-<div><b>Desde $55</b><span>Entrega el mismo día, recolección incluida</span></div>
-<div><b>7 puntos</b><span>Hub central y 6 micro-hubs en la ciudad</span></div>
-<div><b>Cobro contra entrega</b><span>Cobramos por ti al entregar</span></div>
+<div><b>Desde $55</b><span>Recolección incluida</span></div>
+<div><b>Mismo día</b><span>2 ciclos de reparto</span></div>
+<div><b>Cobro contra entrega</b><span>Cobramos por ti</span></div>
 </div>
 </div>
+<div class="hero-art reveal" style="animation-delay:.15s">
+<svg class="hero-map" viewBox="0 0 560 460" role="img" aria-label="Mapa ilustrativo de Mazatlán con el hub central, los micro-hubs y una ruta de reparto">
+<defs>
+<linearGradient id="mar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F4A57"/><stop offset="1" stop-color="#0B2B3B"/></linearGradient>
+<linearGradient id="ruta" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FF6A13"/><stop offset="1" stop-color="#FFC247"/></linearGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#FF7A1A" stop-opacity=".55"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="560" height="460" rx="28" fill="#161A33"/>
+<g stroke="#232849" stroke-width="2">
+<path d="M190 40H540M180 100H540M175 160H540M185 220H540M170 280H540M160 340H540M150 400H540"/>
+<path d="M240 20V440M300 20V440M360 20V440M420 20V440M480 20V440"/>
+</g>
+<path d="M175 20 L540 330" stroke="#2A2F5A" stroke-width="5"/>
+<path d="M0 0H160C130 80 182 140 140 215C102 280 160 340 118 460H0Z" fill="url(#mar)"/>
+<path d="M160 0C130 80 182 140 140 215C102 280 160 340 118 460" fill="none" stroke="#2D3363" stroke-width="8"/>
+<g fill="none" stroke="#1F6676" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M30 90q14-8 28 0t28 0"/><path d="M50 250q14-8 28 0t28 0"/><path d="M20 380q14-8 28 0t28 0"/></g>
+<path id="r1" d="M360 250 C390 230 410 210 420 180 S455 130 470 110" fill="none" stroke="url(#ruta)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+<path id="r2" d="M360 250 C320 290 250 330 190 370" fill="none" stroke="#5EE6D9" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+<path d="M360 250 C300 220 240 180 205 150" fill="none" stroke="#FF9A4D" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10" opacity=".7"/>
+<circle cx="360" cy="250" r="60" fill="url(#halo)"/>
+<g font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600" fill="#C4C8DC">
+<g><circle cx="210" cy="70" r="7" fill="#FF7A1A" stroke="#161A33" stroke-width="3"/><text x="224" y="74">Marina</text></g>
+<g><circle cx="205" cy="150" r="7" fill="#FF7A1A" stroke="#161A33" stroke-width="3"/><text x="219" y="146">Zona Dorada</text></g>
+<g><circle cx="300" cy="190" r="7" fill="#FF7A1A" stroke="#161A33" stroke-width="3"/><text x="270" y="178">Prados del Sol</text></g>
+<g><circle cx="420" cy="180" r="7" fill="#FF7A1A" stroke="#161A33" stroke-width="3"/><text x="434" y="184">Juárez</text></g>
+<g><circle cx="470" cy="110" r="7" fill="#FF7A1A" stroke="#161A33" stroke-width="3"/><text x="410" y="94">Real del Valle</text></g>
+<g><circle cx="190" cy="370" r="7" fill="#5EE6D9" stroke="#161A33" stroke-width="3"/><text x="204" y="388">Centro</text></g>
+</g>
+<g><rect x="326" y="232" width="68" height="36" rx="12" fill="#FF7A1A"/><text x="360" y="255" text-anchor="middle" font-family="Space Grotesk,Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">HUB</text></g>
+<g class="mover"><circle r="9" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite" rotate="auto"><mpath href="#r1"/></animateMotion></circle>
+<circle r="7" fill="#5EE6D9"><animateMotion dur="6.5s" repeatCount="indefinite"><mpath href="#r2"/></animateMotion></circle></g>
+<text x="536" y="440" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="11" fill="#5B6178">Mapa ilustrativo</text>
+</svg>
+<div class="hero-chip"><i>✓</i><div><b>Entregado en Zona Dorada</b><span>Foto, firma y GPS · 2 h 14 min</span></div></div>
 <div id="hero-label"></div>
+</div>
 </div></section>
 
+<div class="stats"><div class="stats-in">
+<div><b>&lt; 4 h</b><span>Entrega local promedio objetivo</span></div>
+<div><b>7 puntos</b><span>Hub central y 6 micro-hubs</span></div>
+<div><b>1,000</b><span>Envíos al día de capacidad</span></div>
+<div><b>98.5 %</b><span>Meta de entregas a tiempo</span></div>
+</div></div>
+
 <section class="sec" id="servicios">
-<p class="eyebrow">Lo que ofrecemos</p>
-<h2>Todo lo que tu negocio necesita para enviar</h2>
-<div class="grid3" style="margin-top:20px">
-<div class="card"><h3>Recolección a domicilio</h3><p>Pasamos a tu negocio o dejas el paquete en el micro-hub más cercano.</p></div>
-<div class="card"><h3>Entrega el mismo día</h3><p>Rutas en moto y van, en dos ciclos de reparto: mañana y tarde.</p></div>
-<div class="card"><h3>Rastreo en tiempo real</h3><p>Tú y tu cliente siguen el paquete con su folio o el código QR de la guía.</p></div>
-<div class="card"><h3>Prueba de entrega digital</h3><p>Cada entrega se cierra con foto, firma y ubicación GPS.</p></div>
-<div class="card"><h3>Cobro contra entrega</h3><p>Cobramos al entregar y queda registrado en el sistema.</p></div>
-<div class="card"><h3>WhatsApp y tienda en línea</h3><p>Avisos por WhatsApp y un enlace de rastreo para poner en tu tienda.</p></div>
+<div class="center"><p class="eyebrow">Lo que ofrecemos</p><h2>Todo lo que tu negocio necesita para enviar</h2><p class="sub">Desde la recolección hasta la prueba de entrega, todo queda registrado y visible para ti y tu cliente.</p></div>
+<div class="grid3" style="margin-top:36px">
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div><h3>Recolección a domicilio</h3><p>Pasamos a tu negocio o dejas el paquete en el micro-hub más cercano.</p></div>
+<div class="card"><div class="ico t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Entrega el mismo día</h3><p>Rutas en moto y van, en dos ciclos de reparto: mañana y tarde.</p></div>
+<div class="card"><div class="ico b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><h3>Rastreo en tiempo real</h3><p>Tú y tu cliente siguen el paquete con su folio o el código QR de la guía.</p></div>
+<div class="card"><div class="ico s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><h3>Prueba de entrega digital</h3><p>Cada entrega se cierra con foto, firma y ubicación GPS.</p></div>
+<div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9h.01M18 15h.01"/></svg></div><h3>Cobro contra entrega</h3><p>Cobramos al entregar y queda registrado en el sistema.</p></div>
+<div class="card"><div class="ico t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 10h8M8 13h5"/></svg></div><h3>WhatsApp y tienda en línea</h3><p>Avisos por WhatsApp y un enlace de rastreo para poner en tu tienda.</p></div>
 </div>
 </section>
 
 <section class="band"><div class="sec">
-<p class="eyebrow">Cómo funciona</p>
-<h2>Así viaja tu paquete</h2>
-<div class="steps" style="margin-top:20px">
+<div class="center"><p class="eyebrow">Cómo funciona</p><h2>Así viaja tu paquete</h2></div>
+<div class="steps" style="margin-top:36px">
 <div class="card"><p class="num">1</p><h3>Solicitas</h3><p>Cotiza y pide tu envío en línea o por WhatsApp.</p></div>
-<div class="card"><p class="num">2</p><h3>Recolectamos</h3><p>Pesamos el paquete y le ponemos guía con código QR.</p></div>
+<div class="card"><p class="num">2</p><h3>Recolectamos</h3><p>Pesamos el paquete y le ponemos guía con QR.</p></div>
 <div class="card"><p class="num">3</p><h3>Clasificamos</h3><p>Se asigna por zona y ciclo de entrega.</p></div>
 <div class="card"><p class="num">4</p><h3>Entregamos</h3><p>Sale del micro-hub más cercano, en moto o van.</p></div>
 <div class="card"><p class="num">5</p><h3>Confirmamos</h3><p>Ves la entrega con foto y hora en el rastreo.</p></div>
@@ -53,16 +95,16 @@
 </div></section>
 
 <section class="sec" id="tarifas">
-<p class="eyebrow">Tarifas</p>
-<h2>Cotiza tu envío al momento</h2>
-<p class="sub">Todas las entregas son el mismo día dentro de Mazatlán. Precios en pesos, IVA incluido.</p>
-<div class="grid2" style="margin-top:20px;align-items:start">
+<div class="grid2" style="align-items:start;gap:40px">
 <div>
-<div class="scroll"><table><thead><tr><th>Tipo de envío</th><th>Hasta</th><th class="n">Precio</th></tr></thead><tbody id="t-base"></tbody></table></div>
-<ul class="hint" id="t-extras" style="padding-left:20px"></ul>
+<p class="eyebrow">Tarifas</p>
+<h2>Precios claros, cotiza al momento</h2>
+<p class="sub">Todas las entregas son el mismo día dentro de Mazatlán. Precios en pesos, IVA incluido.</p>
+<div class="scroll" style="margin-top:20px"><table><thead><tr><th>Tipo de envío</th><th>Hasta</th><th class="n">Precio</th></tr></thead><tbody id="t-base"></tbody></table></div>
+<ul class="hint" id="t-extras" style="padding-left:20px;line-height:1.9"></ul>
 </div>
-<form class="box" id="fq" novalidate>
-<h3 style="font-size:20px;margin-bottom:12px">Cotizador rápido</h3>
+<form class="box" id="fq" novalidate style="position:sticky;top:96px">
+<h3 style="font-size:22px;margin-bottom:14px">Cotizador rápido</h3>
 <div class="g2">
 <label>Tipo<select name="p_tipo" id="q-tipo"></select></label>
 <label>Peso (kg)<input type="number" name="p_peso" min="0.1" step="0.1" value="1"></label>
@@ -72,61 +114,52 @@
 <label class="check"><input type="checkbox" name="cod"> Cobro contra entrega</label>
 <label id="q-cod" hidden>Monto a cobrar (MXN)<input type="number" name="cod_monto" min="1" step="1" value="500"></label>
 <div id="q-res"></div>
-<a class="btn pri mt" href="enviar.html" style="width:100%">Solicitar este envío</a>
+<a class="btn pri mt" href="enviar.html" style="width:100%">Solicitar este envío →</a>
 </form>
 </div>
 </section>
 
 <section class="band" id="planes"><div class="sec">
-<p class="eyebrow">Planes para negocios</p>
-<h2>Si envías seguido, te conviene un plan</h2>
-<div class="grid3" id="t-planes" style="margin-top:20px"></div>
-<p class="hint">Los planes incluyen envíos de hasta 5 kg. Socios de CANACO Servytur: 10 a 15 % de descuento.</p>
-<div class="promo" style="margin-top:28px">
-<div><h2>Prueba ONDEX gratis</h2><p style="font-size:18px;margin:8px 0 18px">De 3 a 5 envíos sin costo para los primeros 50 negocios que se registren. Y si nos recomiendas, participas en el programa de referidos.</p><a class="btn dark" href="negocios.html#registro">Registrar mi negocio</a></div>
+<div class="center"><p class="eyebrow">Planes para negocios</p><h2>Si envías seguido, te conviene un plan</h2><p class="sub">Suscripciones mensuales con recolección programada. Envíos de hasta 5 kg incluidos; socios de CANACO con 10 a 15 % de descuento.</p></div>
+<div class="grid3" id="t-planes" style="margin-top:36px"></div>
+<div class="promo" style="margin-top:40px">
+<div><p class="eyebrow" style="background:rgba(255,255,255,.2);color:#fff">Oferta de lanzamiento</p><h2>Prueba ONDEX gratis</h2><p style="font-size:18px;margin:8px 0 20px;max-width:52ch">De 3 a 5 envíos sin costo para los primeros 50 negocios que se registren. Y si nos recomiendas, participas en el programa de referidos.</p><a class="btn dark" href="negocios.html#registro">Registrar mi negocio →</a></div>
 <p class="big" aria-hidden="true">50</p>
 </div>
 </div></section>
 
 <section class="sec" id="cobertura">
-<p class="eyebrow">Cobertura</p>
-<h2>Estamos cerca de tus clientes</h2>
-<p class="sub">Hub central de 300 m² y seis micro-hubs. Motos para zonas turísticas y de tráfico alto; vans para volumen y envíos entre negocios.</p>
-<div class="grid3" id="zonas" style="margin-top:20px"></div>
+<div class="center"><p class="eyebrow">Cobertura</p><h2>Estamos cerca de tus clientes</h2><p class="sub">Hub central de 300 m² y seis micro-hubs. Motos para zonas turísticas y de tráfico alto; vans para volumen y envíos entre negocios.</p></div>
+<div class="grid3" id="zonas" style="margin-top:36px"></div>
 </section>
 
 <section class="dark"><div class="sec">
-<p class="eyebrow">Por qué ONDEX</p>
-<h2>Lo local, hecho mejor</h2>
-<div class="scroll" style="margin-top:20px"><table style="background:#25252A;border-color:#34343A;color:#E9E4DD">
-<thead><tr><th style="color:#C9C3BC;border-color:#34343A"></th><th style="color:#C9C3BC;border-color:#34343A">Paqueterías tradicionales</th><th style="color:#FB8A4A;border-color:#34343A">ONDEX</th></tr></thead>
-<tbody>
-<tr><td style="border-color:#34343A">Dónde se procesa</td><td style="border-color:#34343A">Hub regional fuera de Mazatlán</td><td style="border-color:#34343A"><b>Micro-hubs 100 % locales</b></td></tr>
-<tr><td style="border-color:#34343A">Envío local</td><td style="border-color:#34343A">24 a 48 horas</td><td style="border-color:#34343A"><b>El mismo día</b></td></tr>
-<tr><td style="border-color:#34343A">Rastreo</td><td style="border-color:#34343A">Limitado o genérico</td><td style="border-color:#34343A"><b>En vivo, con foto, firma y GPS</b></td></tr>
-<tr><td style="border-color:#34343A">Trato</td><td style="border-color:#34343A">Estandarizado</td><td style="border-color:#34343A"><b>Cercano, con atención por WhatsApp</b></td></tr>
-</tbody></table></div>
-<div class="grid2" style="margin-top:36px">
-<div><h3 style="font-size:22px">Misión</h3><p class="sub">Entregar cada envío de nuestros clientes con puntualidad, confiabilidad y seguridad, brindando un servicio honesto y respetuoso, trabajando en equipo y cuidando el medio ambiente.</p></div>
-<div><h3 style="font-size:22px">Valores</h3><p class="sub">Rapidez · Seguridad · Cercanía · Transparencia · Orgullo local</p></div>
+<div class="center"><p class="eyebrow">Por qué ONDEX</p><h2>Lo local, hecho mejor</h2></div>
+<div class="cmp-grid">
+<div class="cmp-col"><h3>Paqueterías tradicionales</h3><ul><li>Procesan en un hub regional fuera de Mazatlán</li><li>Envío local de 24 a 48 horas</li><li>Rastreo limitado o genérico</li><li>Trato estandarizado</li></ul></div>
+<div class="cmp-col on"><h3>ONDEX</h3><ul><li>Micro-hubs 100 % locales</li><li>Entrega el mismo día</li><li>Rastreo en vivo con foto, firma y GPS</li><li>Trato cercano y atención por WhatsApp</li></ul></div>
+</div>
+<div class="grid2" style="margin-top:48px">
+<div class="card"><h3>Misión</h3><p>Entregar cada envío de nuestros clientes con puntualidad, confiabilidad y seguridad, brindando un servicio honesto y respetuoso, trabajando en equipo y cuidando el medio ambiente.</p></div>
+<div class="card"><h3>Valores</h3><p>Rapidez · Seguridad · Cercanía · Transparencia · Orgullo local</p></div>
 </div>
 </div></section>
 
 <section class="sec">
-<div class="box" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
-<div><h2>¿Listo para tu primer envío?</h2><p class="sub">Cotiza en línea, solicita la recolección y sigue tu paquete en tiempo real.</p></div>
-<div class="acts"><a class="btn pri" href="enviar.html">Solicitar envío</a><a class="btn" href="atencion.html">Hablar con nosotros</a></div>
+<div class="cta-band">
+<div><h2>¿Listo para tu primer envío?</h2><p class="sub" style="margin:6px 0 0">Cotiza en línea, solicita la recolección y sigue tu paquete en tiempo real.</p></div>
+<div class="acts"><a class="btn" href="enviar.html">Solicitar envío →</a><a class="btn dark" href="atencion.html">Hablar con nosotros</a></div>
 </div>
 </section>
 
 <footer id="pie"></footer>
 <script type="module">
-import { pintarMarco, etiqueta, cotizar, desgloseHTML, money0, esc, $, linkWhatsApp } from "./comun.js";
+import { pintarMarco, etiqueta, cotizar, desgloseHTML, money0, esc, $ } from "./comun.js";
 import { TARIFAS, PLANES, ZONAS } from "./config.js";
 pintarMarco("inicio");
 $("#hero-label").innerHTML = etiqueta({ folio: "ONX-261202-K7P2Q", ciclo: "Ciclo 1 · mañana", unidad: "Moto", modalidad: "rec",
   dest: { nombre: "Tu cliente", dir: "Av. del Mar 1200", zona: "Zona Dorada" }, rem: { nombre: "Tu negocio" }, paq: { tipo: "chico", peso: "1.5" } });
-$("#t-base").innerHTML = Object.values(TARIFAS.base).map(b => `<tr><td>${b.nombre}</td><td>${b.max} kg</td><td class="n"><b>${money0(b.precio)}</b></td></tr>`).join("");
+$("#t-base").innerHTML = Object.values(TARIFAS.base).map(b => `<tr><td><b>${b.nombre}</b></td><td>${b.max} kg</td><td class="n"><b style="font-size:18px">${money0(b.precio)}</b></td></tr>`).join("");
 $("#t-extras").innerHTML = [
   "Recolección a domicilio incluida",
   `Si lo dejas en un micro-hub: −${money0(TARIFAS.descuentoHub)}`,
@@ -137,7 +170,8 @@ $("#q-tipo").innerHTML = Object.entries(TARIFAS.base).map(([k, b]) => `<option v
 $("#t-planes").innerHTML = PLANES.map(p => `<div class="card plan${p.destacado ? " feat" : ""}">${p.destacado ? `<span class="badge">Recomendado</span>` : ""}<h3>${p.nombre}</h3>
 <span class="pr">${money0(p.precio)}<small style="font-size:15px"> / mes</small></span><p>${p.envios} envíos (≈ ${money0(p.precio / p.envios)} c/u)</p><p>Envío extra: ${money0(p.extra)}</p><p>${p.desc}</p>
 <a class="btn ${p.destacado ? "pri" : ""} mt" href="negocios.html?plan=${p.id}#registro">Elegir ${p.nombre}</a></div>`).join("");
-$("#zonas").innerHTML = ZONAS.map(z => `<div class="card zone"><div><b>${esc(z)}</b><p>Micro-hub</p></div><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/${encodeURIComponent(z + ", Mazatlán, Sinaloa")}">Ver zona</a></div>`).join("");
+const pin = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>`;
+$("#zonas").innerHTML = ZONAS.map(z => `<div class="card zone"><div><span class="pin">${pin}</span><div><b>${esc(z)}</b><p>Micro-hub</p></div></div><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/${encodeURIComponent(z + ", Mazatlán, Sinaloa")}">Ver zona</a></div>`).join("");
 const F = $("#fq");
 const calc = () => {
   const E = n => F.elements[n];

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONDEX · Planes para negocios</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header id="top"></header>
+<main>
+<section class="sec">
+<p class="eyebrow">Para negocios</p>
+<h1>Envía más, paga menos por envío</h1>
+<p class="sub" style="max-width:62ch">Suscripciones mensuales con recolección programada para PyMEs, tiendas en línea, notarías, refaccionarias y negocios de la zona turística.</p>
+<div class="grid3" id="planes" style="margin-top:24px"></div>
+<p class="hint">Los planes incluyen envíos de hasta 5 kg, IVA incluido. Socios de CANACO Servytur: 10 a 15 % de descuento.</p>
+</section>
+
+<section class="band" id="registro"><div class="sec">
+<div class="form-wrap" id="wrap">
+<form id="f" novalidate>
+<h2>Registra tu negocio</h2>
+<p class="sub">Los primeros <b id="promo-n"></b> negocios reciben <b id="promo-e"></b> envíos gratis para probar el servicio.</p>
+<fieldset><legend>Negocio</legend><div class="g2">
+<label><span class="req">Nombre del negocio</span><input type="text" name="nombre" required maxlength="100" autocomplete="organization"></label>
+<label><span class="req">Giro</span><select name="giro" required><option value="">Elige el giro</option><option>Tienda en línea</option><option>Comercio / PyME</option><option>Notaría o despacho</option><option>Refaccionaria</option><option>Hotel o negocio turístico</option><option>Otro</option></select></label>
+<label class="full"><span class="req">Dirección de recolección</span><input type="text" name="dir" required maxlength="160"></label>
+<label><span class="req">Zona</span><select name="zona" required id="zona"><option value="">Elige la zona</option></select></label>
+<label>Envíos aproximados al mes<input type="number" name="volumen" min="1" max="10000" step="1"></label>
+</div></fieldset>
+<fieldset><legend>Contacto</legend><div class="g2">
+<label><span class="req">Nombre de contacto</span><input type="text" name="contacto" required maxlength="100" autocomplete="name"></label>
+<label><span class="req">Teléfono (WhatsApp)</span><input type="tel" name="tel" required maxlength="20" inputmode="tel" autocomplete="tel"></label>
+<label class="full">Correo<input type="email" name="correo" maxlength="120" autocomplete="email"></label>
+</div></fieldset>
+<fieldset><legend>Plan</legend>
+<div class="seg" id="plan-opts"></div>
+<div class="g2 mt">
+<label class="check"><input type="checkbox" name="canaco"> Soy socio de CANACO Servytur</label>
+<label>¿Te recomendó alguien? Código<input type="text" name="referido" maxlength="9" placeholder="REF-XXXXX" autocapitalize="characters"></label>
+</div></fieldset>
+<label class="check" style="margin-top:20px"><input type="checkbox" name="acepto" required> <span>Acepto que ONDEX use estos datos para darme de alta y contactarme, conforme a su aviso de privacidad.</span></label>
+<div class="acts" style="margin-top:20px"><button class="btn pri" type="submit" id="fsave">Enviar registro</button></div>
+<p class="err" id="ferr" role="alert"></p>
+</form>
+<aside class="side"><h2>Qué sigue</h2><div class="box">
+<ol style="padding-left:20px;margin:0;display:grid;gap:10px">
+<li>Recibes tu <b>código de negocio</b> (NEG-…) y tu <b>código de referido</b> (REF-…).</li>
+<li>Te llamamos por WhatsApp para activar tu plan y programar la recolección.</li>
+<li>Usa tu código de negocio al solicitar envíos para que se descuenten de tu plan.</li>
+<li>Comparte tu código de referido: por cada negocio que se registre con él, ganas envíos.</li>
+</ol></div></aside>
+</div>
+</div></section>
+
+<section class="sec" id="integraciones">
+<p class="eyebrow">Integraciones</p>
+<h2>Conecta ONDEX con tu tienda</h2>
+<div class="grid3" style="margin-top:20px">
+<div class="card"><h3>Enlace de rastreo</h3><p>Ponlo en tus correos o mensajes de confirmación; cambia FOLIO por el folio del envío.</p><pre class="code" id="c1"></pre><button class="btn sm" data-copy="c1">Copiar</button></div>
+<div class="card"><h3>Widget de rastreo</h3><p>Pega este código en tu tienda en línea para que tus clientes rastreen sin salir de ella.</p><pre class="code" id="c2"></pre><button class="btn sm" data-copy="c2">Copiar</button></div>
+<div class="card"><h3>Pedidos por WhatsApp</h3><p>Tus clientes y tú pueden pedir envíos por WhatsApp Business con este enlace.</p><pre class="code" id="c3"></pre><button class="btn sm" data-copy="c3">Copiar</button></div>
+</div>
+</section>
+</main>
+<footer id="pie"></footer>
+<script type="module" src="negocios.js"></script>
+</body>
+</html>
