@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONDEX · Paquetería en Mazatlán</title>
+<meta name="description" content="Paquetería local de última milla en Mazatlán. Envíos el mismo día, rastreo en tiempo real y prueba de entrega con GPS, foto y firma.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+</head>
+<body>
+<header id="top"></header>
+
+<section class="hero"><div class="hero-in">
+<div>
+<h1>Envíos dentro de Mazatlán en <span>menos de 4 horas</span>.</h1>
+<p class="lead">Somos una paquetería 100 % local: tu paquete sale del micro-hub más cercano a tu cliente y lo sigues en todo momento, con prueba de entrega con GPS, foto y firma.</p>
+<div class="acts"><a class="btn pri" href="enviar.html">Solicitar un envío</a><a class="btn" href="rastrear.html">Rastrear mi paquete</a><a class="btn" href="negocios.html">Planes para negocios</a></div>
+<div class="pts">
+<div><b>Desde $55</b><span>Entrega el mismo día, recolección incluida</span></div>
+<div><b>7 puntos</b><span>Hub central y 6 micro-hubs en la ciudad</span></div>
+<div><b>Cobro contra entrega</b><span>Cobramos por ti al entregar</span></div>
+</div>
+</div>
+<div id="hero-label"></div>
+</div></section>
+
+<section class="sec" id="servicios">
+<p class="eyebrow">Lo que ofrecemos</p>
+<h2>Todo lo que tu negocio necesita para enviar</h2>
+<div class="grid3" style="margin-top:20px">
+<div class="card"><h3>Recolección a domicilio</h3><p>Pasamos a tu negocio o dejas el paquete en el micro-hub más cercano.</p></div>
+<div class="card"><h3>Entrega el mismo día</h3><p>Rutas en moto y van, en dos ciclos de reparto: mañana y tarde.</p></div>
+<div class="card"><h3>Rastreo en tiempo real</h3><p>Tú y tu cliente siguen el paquete con su folio o el código QR de la guía.</p></div>
+<div class="card"><h3>Prueba de entrega digital</h3><p>Cada entrega se cierra con foto, firma y ubicación GPS.</p></div>
+<div class="card"><h3>Cobro contra entrega</h3><p>Cobramos al entregar y queda registrado en el sistema.</p></div>
+<div class="card"><h3>WhatsApp y tienda en línea</h3><p>Avisos por WhatsApp y un enlace de rastreo para poner en tu tienda.</p></div>
+</div>
+</section>
+
+<section class="band"><div class="sec">
+<p class="eyebrow">Cómo funciona</p>
+<h2>Así viaja tu paquete</h2>
+<div class="steps" style="margin-top:20px">
+<div class="card"><p class="num">1</p><h3>Solicitas</h3><p>Cotiza y pide tu envío en línea o por WhatsApp.</p></div>
+<div class="card"><p class="num">2</p><h3>Recolectamos</h3><p>Pesamos el paquete y le ponemos guía con código QR.</p></div>
+<div class="card"><p class="num">3</p><h3>Clasificamos</h3><p>Se asigna por zona y ciclo de entrega.</p></div>
+<div class="card"><p class="num">4</p><h3>Entregamos</h3><p>Sale del micro-hub más cercano, en moto o van.</p></div>
+<div class="card"><p class="num">5</p><h3>Confirmamos</h3><p>Ves la entrega con foto y hora en el rastreo.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="tarifas">
+<p class="eyebrow">Tarifas</p>
+<h2>Cotiza tu envío al momento</h2>
+<p class="sub">Todas las entregas son el mismo día dentro de Mazatlán. Precios en pesos, IVA incluido.</p>
+<div class="grid2" style="margin-top:20px;align-items:start">
+<div>
+<div class="scroll"><table><thead><tr><th>Tipo de envío</th><th>Hasta</th><th class="n">Precio</th></tr></thead><tbody id="t-base"></tbody></table></div>
+<ul class="hint" id="t-extras" style="padding-left:20px"></ul>
+</div>
+<form class="box" id="fq" novalidate>
+<h3 style="font-size:20px;margin-bottom:12px">Cotizador rápido</h3>
+<div class="g2">
+<label>Tipo<select name="p_tipo" id="q-tipo"></select></label>
+<label>Peso (kg)<input type="number" name="p_peso" min="0.1" step="0.1" value="1"></label>
+</div>
+<div class="seg mt"><label><input type="radio" name="mod" value="rec" checked> Recolección</label><label><input type="radio" name="mod" value="hub"> Lo llevo al micro-hub</label></div>
+<label class="check"><input type="checkbox" name="canaco"> Soy socio de CANACO</label>
+<label class="check"><input type="checkbox" name="cod"> Cobro contra entrega</label>
+<label id="q-cod" hidden>Monto a cobrar (MXN)<input type="number" name="cod_monto" min="1" step="1" value="500"></label>
+<div id="q-res"></div>
+<a class="btn pri mt" href="enviar.html" style="width:100%">Solicitar este envío</a>
+</form>
+</div>
+</section>
+
+<section class="band" id="planes"><div class="sec">
+<p class="eyebrow">Planes para negocios</p>
+<h2>Si envías seguido, te conviene un plan</h2>
+<div class="grid3" id="t-planes" style="margin-top:20px"></div>
+<p class="hint">Los planes incluyen envíos de hasta 5 kg. Socios de CANACO Servytur: 10 a 15 % de descuento.</p>
+<div class="promo" style="margin-top:28px">
+<div><h2>Prueba ONDEX gratis</h2><p style="font-size:18px;margin:8px 0 18px">De 3 a 5 envíos sin costo para los primeros 50 negocios que se registren. Y si nos recomiendas, participas en el programa de referidos.</p><a class="btn dark" href="negocios.html#registro">Registrar mi negocio</a></div>
+<p class="big" aria-hidden="true">50</p>
+</div>
+</div></section>
+
+<section class="sec" id="cobertura">
+<p class="eyebrow">Cobertura</p>
+<h2>Estamos cerca de tus clientes</h2>
+<p class="sub">Hub central de 300 m² y seis micro-hubs. Motos para zonas turísticas y de tráfico alto; vans para volumen y envíos entre negocios.</p>
+<div class="grid3" id="zonas" style="margin-top:20px"></div>
+</section>
+
+<section class="dark"><div class="sec">
+<p class="eyebrow">Por qué ONDEX</p>
+<h2>Lo local, hecho mejor</h2>
+<div class="scroll" style="margin-top:20px"><table style="background:#25252A;border-color:#34343A;color:#E9E4DD">
+<thead><tr><th style="color:#C9C3BC;border-color:#34343A"></th><th style="color:#C9C3BC;border-color:#34343A">Paqueterías tradicionales</th><th style="color:#FB8A4A;border-color:#34343A">ONDEX</th></tr></thead>
+<tbody>
+<tr><td style="border-color:#34343A">Dónde se procesa</td><td style="border-color:#34343A">Hub regional fuera de Mazatlán</td><td style="border-color:#34343A"><b>Micro-hubs 100 % locales</b></td></tr>
+<tr><td style="border-color:#34343A">Envío local</td><td style="border-color:#34343A">24 a 48 horas</td><td style="border-color:#34343A"><b>El mismo día</b></td></tr>
+<tr><td style="border-color:#34343A">Rastreo</td><td style="border-color:#34343A">Limitado o genérico</td><td style="border-color:#34343A"><b>En vivo, con foto, firma y GPS</b></td></tr>
+<tr><td style="border-color:#34343A">Trato</td><td style="border-color:#34343A">Estandarizado</td><td style="border-color:#34343A"><b>Cercano, con atención por WhatsApp</b></td></tr>
+</tbody></table></div>
+<div class="grid2" style="margin-top:36px">
+<div><h3 style="font-size:22px">Misión</h3><p class="sub">Entregar cada envío de nuestros clientes con puntualidad, confiabilidad y seguridad, brindando un servicio honesto y respetuoso, trabajando en equipo y cuidando el medio ambiente.</p></div>
+<div><h3 style="font-size:22px">Valores</h3><p class="sub">Rapidez · Seguridad · Cercanía · Transparencia · Orgullo local</p></div>
+</div>
+</div></section>
+
+<section class="sec">
+<div class="box" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
+<div><h2>¿Listo para tu primer envío?</h2><p class="sub">Cotiza en línea, solicita la recolección y sigue tu paquete en tiempo real.</p></div>
+<div class="acts"><a class="btn pri" href="enviar.html">Solicitar envío</a><a class="btn" href="atencion.html">Hablar con nosotros</a></div>
+</div>
+</section>
+
+<footer id="pie"></footer>
+<script type="module">
+import { pintarMarco, etiqueta, cotizar, desgloseHTML, money0, esc, $, linkWhatsApp } from "./comun.js";
+import { TARIFAS, PLANES, ZONAS } from "./config.js";
+pintarMarco("inicio");
+$("#hero-label").innerHTML = etiqueta({ folio: "ONX-261202-K7P2Q", ciclo: "Ciclo 1 · mañana", unidad: "Moto", modalidad: "rec",
+  dest: { nombre: "Tu cliente", dir: "Av. del Mar 1200", zona: "Zona Dorada" }, rem: { nombre: "Tu negocio" }, paq: { tipo: "chico", peso: "1.5" } });
+$("#t-base").innerHTML = Object.values(TARIFAS.base).map(b => `<tr><td>${b.nombre}</td><td>${b.max} kg</td><td class="n"><b>${money0(b.precio)}</b></td></tr>`).join("");
+$("#t-extras").innerHTML = [
+  "Recolección a domicilio incluida",
+  `Si lo dejas en un micro-hub: −${money0(TARIFAS.descuentoHub)}`,
+  `Cobro contra entrega: ${TARIFAS.codPct * 100} % del monto (mínimo ${money0(TARIFAS.codMin)})`,
+  `Kilo extra arriba de 25 kg: ${money0(TARIFAS.kgExtra)}`,
+  "Se cobra el mayor entre peso real y volumétrico (L × A × H ÷ 5,000)"].map(t => `<li>${t}</li>`).join("");
+$("#q-tipo").innerHTML = Object.entries(TARIFAS.base).map(([k, b]) => `<option value="${k}"${k === "chico" ? " selected" : ""}>${b.nombre}</option>`).join("");
+$("#t-planes").innerHTML = PLANES.map(p => `<div class="card plan${p.destacado ? " feat" : ""}">${p.destacado ? `<span class="badge">Recomendado</span>` : ""}<h3>${p.nombre}</h3>
+<span class="pr">${money0(p.precio)}<small style="font-size:15px"> / mes</small></span><p>${p.envios} envíos (≈ ${money0(p.precio / p.envios)} c/u)</p><p>Envío extra: ${money0(p.extra)}</p><p>${p.desc}</p>
+<a class="btn ${p.destacado ? "pri" : ""} mt" href="negocios.html?plan=${p.id}#registro">Elegir ${p.nombre}</a></div>`).join("");
+$("#zonas").innerHTML = ZONAS.map(z => `<div class="card zone"><div><b>${esc(z)}</b><p>Micro-hub</p></div><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/${encodeURIComponent(z + ", Mazatlán, Sinaloa")}">Ver zona</a></div>`).join("");
+const F = $("#fq");
+const calc = () => {
+  const E = n => F.elements[n];
+  $("#q-cod").hidden = !E("cod").checked;
+  const p = { paq: { tipo: E("p_tipo").value, peso: E("p_peso").value }, modalidad: E("mod").value, canaco: E("canaco").checked, cod: { activo: E("cod").checked, monto: E("cod_monto").value } };
+  $("#q-res").innerHTML = desgloseHTML(cotizar(p));
+};
+F.addEventListener("input", calc); F.addEventListener("change", calc); calc();
+</script>
+</body>
+</html>
